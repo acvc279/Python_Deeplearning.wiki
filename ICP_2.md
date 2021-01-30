@@ -10,4 +10,4 @@ first we declare and initialize step to zero then input the value through user a
 
 First we open the file in read mode and create an empty dictionary. Now we use for loop to each line in the file and we use strip function and split function to remove spaces and split the words from sentence. using for loop we are  going to count each word in sentence and check the word in directory and if it found again increment count again. now print the no of words with count by using dictionary. Now we add our output to the same text file. Again we open the file in append mode then we append the values into sample text file here only string are allowed to append so we are converting values to string to write in file after stored the output to file close the file using close function.
 
-### VIDEO LINK:
+### VIDEO LINK: https://drive.google.com/file/d/1uFM2hihjlPrabd7PB7x3xFKrOSGeuXaL/view?usp=drivesdk
