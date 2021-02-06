@@ -1,4 +1,4 @@
-### VIDEO LINK: 
+### VIDEO LINK: https://youtu.be/swWeSEUte9k
 ### Q1: Create a class Employee and then do the following
 Created an Employee Class and init a name,family,department.Thn created a functions for employee count and average salary. After that created a fulltime employee class and inherited the properties of an employee class and then called the function.
 ### Q2: Write a simple program that parse a Wiki page mentioned below and follow the instructions:https://en.wikipedia.org/wiki/Deep_learning.
