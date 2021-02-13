@@ -2,7 +2,7 @@
 
 ### Q1: find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class.Do you think we should keep this feature?
 First import pandas for read a files
-we found correlation between survived and sex by using
+we found correlation between survived and sex by using 
 (data[['Sex', 'Survived']].groupby(['Sex'], as_index=False).mean().sort_values(by='Survived', ascending=False))
 Yes, because of these feature we get high correlation
 ### Q2: Implement Naïve Bayes method using scikit-learn library
