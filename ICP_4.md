@@ -1,4 +1,4 @@
-### VIDEO LINK:
+### VIDEO LINK: https://drive.google.com/file/d/1YZig1C4SFh1r0-VS6D9dRY24fmRver0l/view?usp=drivesdk
 
 ### Q1: find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class.Do you think we should keep this feature?
 First import pandas for read a files
