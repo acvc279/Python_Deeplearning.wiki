@@ -1,10 +1,11 @@
 ### Video Link:
 ### 1. Delete all the outlierdata for the GarageArea field
-Import Libraies
-Read data from data.csv file
-find the statical detail of data which is mean, percentage max and min values
-Remove anomalies from outlier
-plot visuvalisaton
+Import Libraies ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_5/1.1.PNG)
+Read data from data.csv file ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_5/1.2.PNG)
+find the statical detail of data which is mean, percentage max and min values ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_5/1.3.PNG)
+plot ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_5/1.3.PNG)
+Remove anomalies from outlier https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_5/1.4.PNG
+plot visuvalisaton![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_5/1.6.PNG)
 output:
 ### 2. Create Multiple Regression for the “Restaurant Revenue Prediction” dataset.Evaluate the model using RMSE and R2 score.
 Import libraries
