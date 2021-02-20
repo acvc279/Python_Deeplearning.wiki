@@ -1,0 +1,1 @@
+![](https://github.com/acvc279/Python_Deeplearning/blob/main/Q1.png)
