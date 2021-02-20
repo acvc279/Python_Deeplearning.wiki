@@ -1,4 +1,4 @@
-### Video Link:
+### Video Link:https://drive.google.com/file/d/1bvgWibncwxgj2HR34uEdWB_owdRXYd3b/view?usp=drivesdk
 ### 1. Delete all the outlierdata for the GarageArea field
 Import Libraies ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_5/1.1.PNG)
 Read data from data.csv file ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_5/1.2.PNG)
@@ -24,5 +24,6 @@ finding top correlaion features![](https://github.com/acvc279/Wiki-Images/blob/m
 Then split test train the data
 Using linear regression model
 Evaluating the model using RMSE and R2 Score![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_5/f.PNG)
+Here the error was reduced for doing top 5 correlation features
 
 Learned For this icp: Regression
