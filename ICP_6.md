@@ -1,4 +1,4 @@
-Video Link: 
+### Video Link: 
 ### 1. Apply K means clustering in thedata set provided below:
 * ### Remove any null values by the mean.
 * ### Use the elbow method to find a good number of clusters with the KMeans algorithm
