@@ -25,3 +25,5 @@ WE found kmeans
 ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_6/t33.PNG)
 ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_6/c3.PNG)
 then we got the silhouette score of about 0.40
+
+Learned from this icp Kmeans, PCM,Scaling
