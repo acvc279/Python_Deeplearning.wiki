@@ -18,9 +18,9 @@ Import Natual language toolkit then read the extracted file:
 https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_7/3.1.PNG
 Implemmented word streaming and scentence streaming:
 ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_7/3.2.PNG)
-Implemented streaming(converts the word in to a base form):
+Implemented streaming(converts the word in to a base form):![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_7/3.3.PNG)
 Implementing POS And Lemmatization(Converts the word in to a meaningful base form):
-![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_7/3.3.PNG)
+![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_7/3.4.PNG)
 Implenting Trigram(Sequence of words):
 ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_7/tri.PNG)
 Implementing Named entity recognization(classifies the data in to catagories):
