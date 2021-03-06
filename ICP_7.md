@@ -1,4 +1,4 @@
-### VIDEO LINK:
+### VIDEO LINK: https://drive.google.com/file/d/1CamJP3AyKgrbAm1oGBj4jaO9KSYsW0-h/view?usp=drivesdk
 ### Q1. Change the classifier in the given source code to 
 ### a. SVMand see how accuracy changes
 ### b. Setthe tfidf vectorizer parameter to use bigram and see how the accuracy changes TfidfVectorizer(ngram_range=(1,2))
