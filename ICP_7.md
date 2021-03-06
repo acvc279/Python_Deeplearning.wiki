@@ -15,7 +15,7 @@ Impored all the required libraries then extract the web URL in a function:
 Then create a file and append all the data in to it.
 ### Apply the following on the “input.txt” file: •Tokenization •POS •Stemming •Lemmatization •Trigram •Named Entity Recognition.
 Import Natual language toolkit then read the extracted file:
-https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_7/3.1.PNG
+![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_7/3.1.PNG)
 Implemmented word streaming and scentence streaming:
 ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_7/3.2.PNG)
 Implemented streaming(converts the word in to a base form):![](https://github.com/acvc279/Wiki-Images/blob/main/Images/ICP_7/3.3.PNG)
