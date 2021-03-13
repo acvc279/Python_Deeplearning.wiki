@@ -43,3 +43,5 @@ y = cancer_data['diagnosis']
 X_train, X_test, Y_train, Y_test = train_test_split(x_normalization, y,test_size=0.25, random_state=87)
 ```
 Then perform sequentional model and we got hte accuraccy of 95% with only 14% of loss.
+In these we observed, After normalization the accuraccy will increase with decrease loss.
+Learned from the ICp: Keras
