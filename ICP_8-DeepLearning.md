@@ -1,4 +1,4 @@
-### VIDEO LINK: 
+### VIDEO LINK: https://drive.google.com/file/d/1n5QSIbQS90GQSFTA4rYoKjNxryG881Ff/view?usp=drivesdk 
 ###Q1: Use the use case in the class Add more Dense layers to the existing code and check how the accuracy changes.
 Imported all the required libraries and then load data.
 perform Train test split on the data and also perform Sequential Model:
