@@ -1,4 +1,4 @@
-### VIDEO LINK: 
+### VIDEO LINK: https://drive.google.com/file/d/1UuiLgp7lbMFMZXNcVu9tLe5x-1ipIaVM/view?usp=drivesdk
 ### Q1: Plot the loss and accuracy for both training data and validation datausing the history object in the source code.
 First, Import all the necessary libraries than load the test and train data mnist. 
 Displying the first image in training data:
