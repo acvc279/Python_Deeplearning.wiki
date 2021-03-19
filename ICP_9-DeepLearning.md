@@ -1,4 +1,4 @@
-VIDEO LINK: 
+### VIDEO LINK: 
 ### Q1: Plot the loss and accuracy for both training data and validation datausing the history object in the source code.
 First, Import all the necessary libraries than load the test and train data mnist. 
 Displying the first image in training data:
@@ -48,4 +48,5 @@ Here is The plot of Loss and accuracy.
 Run the Q3 code without scaling and we obseredd that the loss is incresed from 10% to 12% and accuracy Decresed from 98% to 96%.
 ![](https://github.com/acvc279/Python_Deeplearning/blob/main/ICP_9%20DeepLearning/Screenshots/Q4DL/3(4).PNG)
 Here is the polt of loss and accuracy.
-
+### Learned from these ICp
+Basic concepts of Neral Networks.
