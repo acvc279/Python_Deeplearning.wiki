@@ -1,4 +1,4 @@
-### VIDEO LINK:
+### VIDEO LINK:https://drive.google.com/file/d/1dIklqHFcH9xOV37OqqrhZRNYwwA6tK3T/view?usp=drivesdk
 ### Q1: In the code provided,there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run.
 First Import all the required libraries then impot the data. Remove unwanted values from the data.
 * Tokenizing the data ![](https://github.com/acvc279/Wiki-Images/blob/main/Images/icp10/1.PNG)
