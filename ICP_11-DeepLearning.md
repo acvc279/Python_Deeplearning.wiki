@@ -53,3 +53,5 @@ Output:
 ![](https://github.com/acvc279/Python_Deeplearning/blob/main/ICP_11%20DeepLearning/Screenshots/Q2(2).PNG)
 ![](https://github.com/acvc279/Python_Deeplearning/blob/main/ICP_11%20DeepLearning/Screenshots/Q2(3).PNG)
 ![](https://github.com/acvc279/Python_Deeplearning/blob/main/ICP_11%20DeepLearning/Screenshots/Q2(4).PNG)
+
+Learned from these icp: CNN
