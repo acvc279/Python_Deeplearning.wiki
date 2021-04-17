@@ -25,3 +25,6 @@ output before adding layers:![](https://github.com/acvc279/Wiki-Images/blob/main
 After adding the above layers we got the accuracy of 
 here is the output: 
 ### Q3:Visualize Loss and Accuracy using the history object.
+After Completing of first task visualize the data in the form of graph for loss and accuraccy.
+;
+### Q2(Bonus Question):Predict the first 4 images of the test data using the above model. Then, compare withthe actual label for those 4 images to check whether or not the model has predicted correctly.
