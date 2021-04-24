@@ -15,11 +15,11 @@ tokenizer = Tokenizer(num_words=max_fatures, split=' ')
 tokenizer.fit_on_texts(data['text'].values)
 ```
 * Create a model
-pic1
+![](https://github.com/acvc279/Wiki-Images/blob/main/pic1.PNG)
 * Label encoder
-pic2
+![](https://github.com/acvc279/Wiki-Images/blob/main/pic2.PNG)
 * Filering the model and finding accuraccy
-pic3
+![](https://github.com/acvc279/Wiki-Images/blob/main/pic3.PNG)
 * Saved the model: `model.save('sentimentsaved.h5')`
 * Here we are going to predict the whether the given tweet is positive or negative
 * Loading the saved file `data = models.load_model('sentimentsaved.h5')`
@@ -39,8 +39,8 @@ if(np.argmax(sentiment) == 0):
 elif (np.argmax(sentiment) == 1):
     print("positive")
 ```
-* OUTPUT of sourcecode: pic output1
-* Output of predicting segment of tweet: pic output2
+* OUTPUT of sourcecode: ![](https://github.com/acvc279/Python_Deeplearning/blob/main/ICP12_DeepLearning/Screenshots/Output1(1).PNG)
+* Output of predicting segment of tweet: ![](https://github.com/acvc279/Python_Deeplearning/blob/main/ICP12_DeepLearning/Screenshots/Output1(2).PNG)
 
 ### 2. Apply GridSearchCV on the source code provided in the class
 * Get the source code which we have done on first question.
@@ -59,10 +59,13 @@ grid_result= grid.fit(X_train, Y_train)
 # summarize results
 print("Best: %f using %s" % (grid_result.best_score_, grid_result.best_params_))
 ```
-* Output after performing gridcv: output pic 2
+* Output after performing gridcv: ![](https://github.com/acvc279/Python_Deeplearning/blob/main/ICP12_DeepLearning/Screenshots/Output2.PNG)
 ### 3. Apply the code on spam dataset availablein thesourcecode (text classification on the spam.csvdata set)
 * Perform the source on spam dataset.
 * Load the spam dataset: `data = pd.read_csv('spam.csv',encoding='latin-1')`
 * keep the required colomns: `data = data[['v2','v1']]`
 * Now  done the operations which have done on 1st question which is source code and execute it.
-* Output: pic put 3  
+* Output: ![](https://github.com/acvc279/Python_Deeplearning/blob/main/ICP12_DeepLearning/Screenshots/Output%203.PNG) 
+
+* Learned from these ICP: RNN, GridSerachCV, LSTN
+* Difficulty faced: nothing, all good.
