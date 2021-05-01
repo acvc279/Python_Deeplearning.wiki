@@ -1,4 +1,4 @@
-### VideoLink:
+### VideoLink:https://drive.google.com/file/d/1BFGk_1reA8ZvQ_7OFlNu0xY7q8Yol0Mh/view?usp=drivesdk
 ### Q1: Add one more hidden layer to autoencoder.
 * Import all the required libraries.
 * This is the size of our encoded representations. 32 floats -> compression of factor 24.5, assuming the input is 784 floats.`encoding_dim = 32`
